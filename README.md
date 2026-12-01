@@ -77,5 +77,5 @@ IoT & Analytics: IoT Hub, Event Hubs, Stream Analytics, Power BI.
 <img width="1866" height="1078" alt="Screenshot 2026-10-31 090425" src="https://github.com/user-attachments/assets/c1265413-da4a-4cef-90d0-f0e6640558cf" />
 <img width="1917" height="1078" alt="Screenshot 2026-10-31 090436" src="https://github.com/user-attachments/assets/cd66defe-ff26-4a6b-83be-4a5c9a1376d3" />
 
-
-
+ # Result:
+Thus an account was created in AWS platform and all the services were explored.
