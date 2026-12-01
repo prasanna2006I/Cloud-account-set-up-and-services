@@ -1,79 +1,79 @@
-# EX NO: 1 Cloud-account-set-up-and-services
-## Name: Prasanna I
-## Reg no: 212223220079
-## AIM
-To create a cloud account in Microsoft Azure and to explore all of its services.
 
-# Procedure
-## Step 1: Go to the Azure Website
- Visit https://azure.microsoft.com
+# EX NO 1: Cloud-account-set-up-and-services
 
-Click on "Free Account" in the top-right corner.
+### Name : Prasanna I
+### Reg no: 212223220079
 
-## Step 2: Sign in or Create a Microsoft Account
-If you already have a Microsoft account (Outlook/Hotmail), sign in.
+## Aim:
+To create an cloud account in AWS and to explore all of its services.
 
-Otherwise, create a new Microsoft account with your email ID and password.
+## Procedure
+## Step 1: Go to the AWS Website
+• Visit https://aws.amazon.com
 
-## Step 3: Enter Account Information
-Provide your details: Name, Country/Region, Phone Number.
+• Click “Create an AWS Account” in the top right corner.
 
-Verify your phone number through SMS/Call verification.
+## Step 2: Enter Account Information
+• Email address – Use a valid email you have access to.
 
-## Step 4: Identity Verification
-Provide credit/debit card details for identity verification.
+• Password – Create a strong password.
 
-Note: You won’t be charged immediately.
+• AWS account name – This is the name you want to associate with your AWS account (e.g., your name or company name).
 
-Microsoft Azure offers Free Credits (e.g., $200 for 30 days) and 12 months of free services.
+## Step 3: Choose Account Type
+• Personal or Professional – Select based on how you plan to use AWS.
 
-## Step 5: Accept Agreement
-Review Microsoft Azure Agreement and Privacy Statement.
+• Fill in your contact information (name, address, phone number).
 
-Click Sign Up to complete registration.
+## Step 4: Enter Payment Information
+• Provide credit/debit card details.
 
-## Step 6: Access Azure Portal
-Go to https://portal.azure.com .
+Note: You won’t be charged immediately. AWS offers a Free Tier, but entering card details is mandatory.
 
-Sign in with your Microsoft credentials.
+## Step 5: Verify Your Identity
+• Enter your phone number.
 
-This opens the Azure Management Portal (Dashboard).
+• AWS will send a verification code via call or text.
 
-Secure Your Azure Account
+• Enter the code to confirm your identity.
 
-Enable Multi-Factor Authentication (MFA): Go to Azure Active Directory (Azure AD) → Security → MFA.
-Register your phone/email for extra protection.
+## Step 6: Choose a Support Plan
+Choose one of the following: • Basic Support (Free)
 
-Create a User with Administrative Access (instead of using root/global admin): Navigate to Azure Active Directory → Users.
-Click + New User and provide user details.
+• Developer Support
 
-Assign Global Administrator or Owner role to this user.
+• Business Support
 
-Sign in as the New User: Use the invitation email sent to the new user.
-Sign in with their credentials for daily administration.
+• Enterprise Support
 
-Services Overview in Azure
+For most beginners, select Basic Support.
 
-Once logged in, explore the various services available on the Azure portal:
+## Step 7: Complete the Sign-Up
+• After reviewing all the details, click "Sign Up".
 
-Compute: Virtual Machines, Azure Functions, App Services.
+• You’ll receive a confirmation email once your account is activated (usually within a few minutes).
 
-Networking: Virtual Networks, Load Balancers, VPN Gateway.
+## Step 8: Sign In to AWS Console
+• Go to https://console.aws.amazon.com
 
-Storage: Blob Storage, Disk Storage, File Shares.
+• Log in using your email and password to start using AWS services.
 
-Databases: Azure SQL Database, Cosmos DB, MySQL, PostgreSQL.
+Create a user with administrative access
+After you sign up for an AWS account, secure your AWS account root user, enable AWS IAM Identity Center, and create an administrative user so that you don't use the root user for everyday tasks.
 
-AI & Machine Learning: Cognitive Services, Azure ML.
+Secure your AWS account root user
+Sign in to the AWS Management Console (https://console.aws.amazon.com) as the account owner by choosing Root user and entering your AWS account email address. On the next page, enter your password. Turn on multi-factor authentication (MFA) for your root user.
 
-Security: Azure Active Directory, Key Vault, Security Center.
+Create user with administrative access
+Enable IAM Identity Center. In IAM Identity Center, grant administrative access to a user.
 
-DevOps & Tools: Azure DevOps, GitHub Actions integration.
+Sign in as the user with administrative access
+To sign in with your IAM Identity Center user, use the sign-in URL that was sent to your email address when you created the IAM Identity Center user.
 
-IoT & Analytics: IoT Hub, Event Hubs, Stream Analytics, Power BI.
+Services Overview:
+• Explore all the available services in AWS platform.
 
 # OUTPUT:
-(Insert screenshots of your Azure portal dashboard and services explored here)
 <img width="1866" height="1078" alt="Screenshot 2026-10-31 090425" src="https://github.com/user-attachments/assets/c1265413-da4a-4cef-90d0-f0e6640558cf" />
 <img width="1917" height="1078" alt="Screenshot 2026-10-31 090436" src="https://github.com/user-attachments/assets/cd66defe-ff26-4a6b-83be-4a5c9a1376d3" />
 
